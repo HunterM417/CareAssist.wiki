@@ -1,7 +1,7 @@
 ## Introductions
 Welcome to **CareAssist**, a senior capstone project at Texas A&M University dedicated to changing the way technology works in the geriatric care industry.  Learn more about us in our [about us](https://github.com/HunterM417/CareAssist/wiki/About-Us) section.
 
-This wiki is the main source of documentation for developers working with (or [contributing](https://github.com/HunterM417/CareAssist/wiki/Care-Assist-Contributing-Guides) to) the CareAssist project.
+This wiki is the main source of documentation for developers working with (or [contributing](https://github.com/HunterM417/CareAssist/wiki/Care-Assist-Contributing-Guide) to) the CareAssist project.
 ***
 
 ## Setup and Usage
