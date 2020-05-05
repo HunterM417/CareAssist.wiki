@@ -1,0 +1,1 @@
+We have two major interfaces to connect, along with a database for user information storage.
