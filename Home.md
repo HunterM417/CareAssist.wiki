@@ -9,5 +9,5 @@ This wiki is the main source of documentation for developers working with (or co
 
 
 The CareAssist external setup and usage is divided into two parts.
-1. A patient-worn smartwatch, either with internet connectivity or connected to a phone; and,
+1. [A patient-worn smartwatch, either with internet connectivity or connected to a phone](https://github.com/HunterM417/CareAssist/wiki/Patient-Setup-and-Application-Usage); and,
 2. [A caretaker utilized web portal.](https://github.com/HunterM417/CareAssist/wiki/Caretaker-Portal-Setup-and-Application-Usage)
