@@ -14,3 +14,6 @@ The CareAssist external setup and usage is divided into two parts.
 
 ## Design
 Our [design specification](https://github.com/HunterM417/CareAssist/wiki/Design-Documentation) was created with a specific mission in mind, and limited scope (1 semester).  While the scope of this project might grow, the mission remains _to assist caretakers in their pursuit of health and wellness for geriatric patients with technological innovation._
+
+## API
+Our implementation was _not_ particularly built to be an independent API, but our [API Specification](https://github.com/HunterM417/CareAssist/wiki/API-Specification) should be able to help you to understand the structure of our project and how it could be reworked into an API.
