@@ -2,9 +2,15 @@
 Welcome to **CareAssist**, a senior capstone project at Texas A&M University dedicated to changing the way technology works in the geriatric care industry.  Learn more about us in our [about us](https://github.com/HunterM417/CareAssist/wiki/About-Us) section.
 
 This wiki is the main source of documentation for developers working with (or [contributing](https://github.com/HunterM417/CareAssist/wiki/Care-Assist-Contributing-Guide) to) the CareAssist project.
+
 ***
 
 ## Setup and Usage
 The CareAssist external setup and usage is divided into two parts.
 1. [A patient-worn smartwatch, either with internet connectivity or connected to a phone](https://github.com/HunterM417/CareAssist/wiki/Patient-Setup-and-Application-Usage); and,
 2. [A caretaker utilized web portal.](https://github.com/HunterM417/CareAssist/wiki/Caretaker-Portal-Setup-and-Application-Usage)
+
+***
+
+## Design
+Our [design specification]() was created with a specific mission in mind, and a limited scope (1 semester).  While the scope of this project might grow, the mission remains to 
