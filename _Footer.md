@@ -1,1 +1,1 @@
-Copyright 2020 - CareAssist at Texas A&M University
+2020 CareAssist at Texas A&M University
