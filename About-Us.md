@@ -1,5 +1,3 @@
-# About CareAssist
-
 We are CareAssist, a senior capstone project at Texas A&M University.  Our team is
 * Hunter Martin
 * Grant Hill
