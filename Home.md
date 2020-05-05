@@ -3,3 +3,11 @@
 Welcome to **CareAssist**, a senior capstone project at Texas A&M University dedicated to changing the way technology works in the geriatric care industry.
 
 This wiki is the main source of documentation for developers working with (or contributing to) the CareAssist project.
+
+
+***
+
+
+The CareAssist external setup and usage is divided into two parts.
+1. A patient-worn smartwatch, either with internet connectivity or connected to a phone; and,
+2. A caretaker utilized web portal.
