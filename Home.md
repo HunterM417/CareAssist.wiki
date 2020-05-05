@@ -17,3 +17,6 @@ Our [design specification](https://github.com/HunterM417/CareAssist/wiki/Design-
 
 ## API
 Our implementation was _not_ particularly built to be an independent API, but our [API Specification](https://github.com/HunterM417/CareAssist/wiki/API-Specification) should be able to help you to understand the structure of our project and how it could be reworked into an API.
+
+## Conclusion
+Again, thank you for you interest in our project.  Feel free to reach out to [our team](emailto:csce482-careassist@googlegroups.com) with any questions.
