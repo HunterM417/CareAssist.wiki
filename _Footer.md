@@ -1,1 +1,1 @@
-Copyright 2020 - CareAssist at Texas A&M University
+All code is property of Texas A&M's CareAssist, and is free to use under GNU Affero General Public License v3.0.
