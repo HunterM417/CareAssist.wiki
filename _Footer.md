@@ -1,1 +1,1 @@
-All code is property of Texas A&M's CareAssist, and is free to use under the [license](https://github.com/HunterM417/CareAssist/blob/master/LICENSE)
+Code and documentation are property of Texas A&M's CareAssist and is free to use under our [license](https://github.com/HunterM417/CareAssist/blob/master/LICENSE).
