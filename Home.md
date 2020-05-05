@@ -13,4 +13,4 @@ The CareAssist external setup and usage is divided into two parts.
 ***
 
 ## Design
-Our [design specification]() was created with a specific mission in mind, and a limited scope (1 semester).  While the scope of this project might grow, the mission remains to 
+Our [design specification]() was created with a specific mission in mind, and limited scope (1 semester).  While the scope of this project might grow, the mission remains _to assist caretakers in their pursuit of health and wellness for geriatric patients with technological innovation._
